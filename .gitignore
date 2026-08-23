@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Data absensi & hasil rekap (data pribadi karyawan - JANGAN masuk GitHub)
+input/
+output/
+backup/
+logs/
+uploads/
+
+# Database & rahasia
+*.db
+database.db
+.env
